@@ -1,0 +1,195 @@
+.874826050750525 44
+0.7579336404213847 77
+0.6713228589819151 98
+0.6046755459393587 112
+0.554112801097675 116
+0.5151537094881394 120
+0.483305042645702 123
+0.45530509168078603 123
+0.43002124453467133 130
+0.4058943854652227 137
+0.5023942018949391 28
+***first try 196*35*10 model
+
+
+This epoch train loss is 0.8851916850698199, and its number of corect guesses is 33
+this epoch test loss is 0.8275458422095566, and it made this many roght answers 18
+This epoch train loss is 0.7690855664342788, and its number of corect guesses is 81
+this epoch test loss is 0.7485191762822894, and it made this many roght answers 22
+This epoch train loss is 0.6815490678649001, and its number of corect guesses is 105
+this epoch test loss is 0.6851042360095054, and it made this many roght answers 22
+This epoch train loss is 0.6078056938598488, and its number of corect guesses is 116
+this epoch test loss is 0.6387488097344953, and it made this many roght answers 23
+This epoch train loss is 0.5490703073918046, and its number of corect guesses is 123
+this epoch test loss is 0.6088533118861894, and it made this many roght answers 26
+This epoch train loss is 0.5047857723683673, and its number of corect guesses is 130
+this epoch test loss is 0.5806589667925521, and it made this many roght answers 27
+This epoch train loss is 0.46982136092162624, and its number of corect guesses is 133
+this epoch test loss is 0.5561873258651764, and it made this many roght answers 28
+This epoch train loss is 0.44124943467496464, and its number of corect guesses is 135
+this epoch test loss is 0.537845039722358, and it made this many roght answers 29
+This epoch train loss is 0.4157154586770175, and its number of corect guesses is 139
+this epoch test loss is 0.5237582811548174, and it made this many roght answers 31
+This epoch train loss is 0.3944069780413988, and its number of corect guesses is 141
+this epoch test loss is 0.5095790077726352, and it made this many roght answers 31
+
+*** the same model pretty much***
+
+This 799 epoch train loss is 0.8195059022762304, and its number of corect guesses is 250
+this epoch test loss is 0.7135078751171947, and it made this many roght answers 107
+This 799 epoch train loss is 0.6305296087695766, and its number of corect guesses is 532
+this epoch test loss is 0.5951144582367995, and it made this many roght answers 144
+This 799 epoch train loss is 0.5338660412652517, and its number of corect guesses is 604
+this epoch test loss is 0.5387193588933445, and it made this many roght answers 151
+This 799 epoch train loss is 0.4892278647285353, and its number of corect guesses is 629
+this epoch test loss is 0.5097097610560697, and it made this many roght answers 154
+This 799 epoch train loss is 0.4631269164482624, and its number of corect guesses is 636
+this epoch test loss is 0.4916512168908592, and it made this many roght answers 155
+This 799 epoch train loss is 0.4427372735953178, and its number of corect guesses is 648
+this epoch test loss is 0.47880986545105164, and it made this many roght answers 156
+This 799 epoch train loss is 0.4258199107522902, and its number of corect guesses is 661
+this epoch test loss is 0.47146049396681033, and it made this many roght answers 157
+This 799 epoch train loss is 0.41113212098247465, and its number of corect guesses is 677
+this epoch test loss is 0.4634501817459062, and it made this many roght answers 157
+This 799 epoch train loss is 0.397940624923933, and its number of corect guesses is 679
+this epoch test loss is 0.45511749185938577, and it made this many roght answers 158
+This 799 epoch train loss is 0.3854461598382271, and its number of corect guesses is 681
+this epoch test loss is 0.44962511724837606, and it made this many roght answers 158
+
+*** model that is 196*14*10 but has 
+
+
+aded 800 train samples and 200 test samples.
+Input length: 196, value range: [-0.50, 0.49]
+Sample label: 0, one-hot: [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Model parameter count: 2908
+This 0 epoch training cross-enthropy loss is 1.9185730218019008, and its number of corect guesses is 259
+this epoch test cross entropy loss is 1.4432139883776307, and it made this many roght answers 106
+This 1 epoch training cross-enthropy loss is 1.0134189339472215, and its number of corect guesses is 542
+this epoch test cross entropy loss is 0.9406339389962136, and it made this many roght answers 138
+This 2 epoch training cross-enthropy loss is 0.6524150559904238, and its number of corect guesses is 631
+this epoch test cross entropy loss is 0.8705612884055277, and it made this many roght answers 150
+This 3 epoch training cross-enthropy loss is 0.5196510666711938, and its number of corect guesses is 673
+this epoch test cross entropy loss is 0.8096484595338095, and it made this many roght answers 158
+This 4 epoch training cross-enthropy loss is 0.45772459471437554, and its number of corect guesses is 688
+this epoch test cross entropy loss is 0.7837874236848953, and it made this many roght answers 161
+This 5 epoch training cross-enthropy loss is 0.41206012720356333, and its number of corect guesses is 696
+this epoch test cross entropy loss is 0.7766511959874753, and it made this many roght answers 161
+This 6 epoch training cross-enthropy loss is 0.37840797793633696, and its number of corect guesses is 703
+this epoch test cross entropy loss is 0.7502806228928107, and it made this many roght answers 161
+This 7 epoch training cross-enthropy loss is 0.35637996400842503, and its number of corect guesses is 708
+this epoch test cross entropy loss is 0.753515064058755, and it made this many roght answers 163
+This 8 epoch training cross-enthropy loss is 0.3345846895153649, and its number of corect guesses is 711
+this epoch test cross entropy loss is 0.7606843388595663, and it made this many roght answers 161
+This 9 epoch training cross-enthropy loss is 0.3143260702995098, and its number of corect guesses is 716
+this epoch test cross entropy loss is 0.758990370162801, and it made this many roght answers 163
+
+*** new kinda model. softmaxed it
+
+
+Loaded 1600 train samples and 400 test samples.
+Input length: 196, value range: [-0.50, 0.49]
+Sample label: 7, one-hot: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+Model parameter count: 2908
+This 0 epoch training cross-enthropy loss is 1.4535453259011815, and its number of corect guesses is 811
+this epoch test cross entropy loss is 0.8259512019620966, and it made this many right answers 298, 74.5 %
+This 1 epoch training cross-enthropy loss is 0.7105442848225055, and its number of corect guesses is 1225
+this epoch test cross entropy loss is 0.6625068434698983, and it made this many right answers 318, 79.5 %
+This 2 epoch training cross-enthropy loss is 0.5830631456803093, and its number of corect guesses is 1299
+this epoch test cross entropy loss is 0.5936897715585655, and it made this many right answers 320, 80.0 %
+This 3 epoch training cross-enthropy loss is 0.5266573567261787, and its number of corect guesses is 1315
+this epoch test cross entropy loss is 0.6167615546082496, and it made this many right answers 319, 79.75 %
+This 4 epoch training cross-enthropy loss is 0.48344078324626955, and its number of corect guesses is 1355
+this epoch test cross entropy loss is 0.5703147165110553, and it made this many right answers 322, 80.5 %
+This 5 epoch training cross-enthropy loss is 0.4536064949491422, and its number of corect guesses is 1374
+this epoch test cross entropy loss is 0.5319411681464686, and it made this many right answers 330, 82.5 %
+This 6 epoch training cross-enthropy loss is 0.4195748846354781, and its number of corect guesses is 1396
+this epoch test cross entropy loss is 0.5084700828035327, and it made this many right answers 339, 84.75 %
+This 7 epoch training cross-enthropy loss is 0.3946483078766752, and its number of corect guesses is 1410
+this epoch test cross entropy loss is 0.5116557792687947, and it made this many right answers 338, 84.5 %
+This 8 epoch training cross-enthropy loss is 0.37565841314970155, and its number of corect guesses is 1426
+this epoch test cross entropy loss is 0.520936825340033, and it made this many right answers 338, 84.5 %
+This 9 epoch training cross-enthropy loss is 0.3550021045297852, and its number of corect guesses is 1435
+this epoch test cross entropy loss is 0.5737484989601385, and it made this many right answers 332, 83.0 %
+
+*** just more data, overfit after 6 epochs.
+
+
+Loaded 800 train samples and 200 test samples.
+Input length: 196, value range: [-0.50, 0.49]
+Sample label: 0, one-hot: [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Model parameter count: 2908
+This 0 epoch training cross-enthropy loss is 1.9557844534757742, and its number of corect guesses is 279
+this epoch test cross entropy loss is 1.495343872650321, and it made this many right answers 112, 56.00000000000001 %
+This 1 epoch training cross-enthropy loss is 1.0752758563181395, and its number of corect guesses is 544
+this epoch test cross entropy loss is 0.9621428774924918, and it made this many right answers 143, 71.5 %
+This 2 epoch training cross-enthropy loss is 0.6846274726650584, and its number of corect guesses is 637
+this epoch test cross entropy loss is 0.7126202413786108, and it made this many right answers 157, 78.5 %
+This 3 epoch training cross-enthropy loss is 0.532677843353431, and its number of corect guesses is 679
+this epoch test cross entropy loss is 0.6554537268100001, and it made this many right answers 162, 81.0 %
+This 4 epoch training cross-enthropy loss is 0.46233381730930695, and its number of corect guesses is 693
+this epoch test cross entropy loss is 0.6971847920962183, and it made this many right answers 159, 79.5 %
+This 5 epoch training cross-enthropy loss is 0.4020873085240222, and its number of corect guesses is 693
+this epoch test cross entropy loss is 0.583814125421577, and it made this many right answers 167, 83.5 %
+This 6 epoch training cross-enthropy loss is 0.388566549018454, and its number of corect guesses is 701
+this epoch test cross entropy loss is 0.5649574961418313, and it made this many right answers 168, 84.0 %
+This 7 epoch training cross-enthropy loss is 0.341730725379703, and its number of corect guesses is 713
+this epoch test cross entropy loss is 0.7383921351199969, and it made this many right answers 159, 79.5 %
+This 8 epoch training cross-enthropy loss is 0.34712769005714683, and its number of corect guesses is 714
+this epoch test cross entropy loss is 0.6749260215230509, and it made this many right answers 167, 83.5 %
+This 9 epoch training cross-enthropy loss is 0.3221428553169707, and its number of corect guesses is 710
+this epoch test cross entropy loss is 0.6078994083608852, and it made this many right answers 170, 85.0 %
+*** hard to make batching work
+
+
+Loaded 800 train samples and 200 test samples.
+Input length: 196, value range: [-0.50, 0.49]
+Sample label: 0, one-hot: [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Model parameter count: 2908
+This 0 epoch training cross-enthropy loss is 1.9732640664611072, and its number of corect guesses is 278
+this epoch test cross entropy loss is 1.61402867773568, and it made this many right answers 94, 47.0 %
+This 1 epoch training cross-enthropy loss is 1.124798437757198, and its number of corect guesses is 528
+this epoch test cross entropy loss is 1.0585257682945532, and it made this many right answers 127, 63.5 %
+This 2 epoch training cross-enthropy loss is 0.7313336616113005, and its number of corect guesses is 629
+this epoch test cross entropy loss is 0.852028705643266, and it made this many right answers 146, 73.0 %
+This 3 epoch training cross-enthropy loss is 0.5801934074941579, and its number of corect guesses is 651
+this epoch test cross entropy loss is 0.6150756096917667, and it made this many right answers 165, 82.5 %
+This 4 epoch training cross-enthropy loss is 0.5011038893638691, and its number of corect guesses is 677
+this epoch test cross entropy loss is 0.8349274922046852, and it made this many right answers 149, 74.5 %
+This 5 epoch training cross-enthropy loss is 0.46344584706795366, and its number of corect guesses is 682
+this epoch test cross entropy loss is 0.6466499800871398, and it made this many right answers 166, 83.0 %
+This 6 epoch training cross-enthropy loss is 0.3979878158480296, and its number of corect guesses is 703
+this epoch test cross entropy loss is 0.6426375867104298, and it made this many right answers 167, 83.5 %
+This 7 epoch training cross-enthropy loss is 0.3728523436569188, and its number of corect guesses is 708
+this epoch test cross entropy loss is 0.563795582123081, and it made this many right answers 172, 86.0 %
+This 8 epoch training cross-enthropy loss is 0.3589697650256513, and its number of corect guesses is 702
+this epoch test cross entropy loss is 0.7219638365478103, and it made this many right answers 161, 80.5 %
+This 9 epoch training cross-enthropy loss is 0.32946766409643735, and its number of corect guesses is 718
+this epoch test cross entropy loss is 0.6409048949163835, and it made this many right answers 166, 83.0 %
+*** introducing weight decay
+
+Loaded 800 train samples and 200 test samples.
+Input length: 196, value range: [-0.50, 0.49]
+Sample label: 0, one-hot: [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Model parameter count: 2908
+This 0 epoch training cross-enthropy loss is 2.1440560318495248, and its number of corect guesses is 185
+this epoch test cross entropy loss is 1.8643724535077353, and it made this many right answers 86, 43.0 %
+This 1 epoch training cross-enthropy loss is 1.484077348190304, and its number of corect guesses is 434
+this epoch test cross entropy loss is 1.1057997727006543, and it made this many right answers 140, 70.0 %
+This 2 epoch training cross-enthropy loss is 0.9371782047513499, and its number of corect guesses is 569
+this epoch test cross entropy loss is 0.8982068665785404, and it made this many right answers 146, 73.0 %
+This 3 epoch training cross-enthropy loss is 0.7287305620950904, and its number of corect guesses is 617
+this epoch test cross entropy loss is 0.8194684283702018, and it made this many right answers 145, 72.5 %
+This 4 epoch training cross-enthropy loss is 0.637705621348234, and its number of corect guesses is 640
+this epoch test cross entropy loss is 0.7766459786077442, and it made this many right answers 160, 80.0 %
+This 5 epoch training cross-enthropy loss is 0.5447810087818605, and its number of corect guesses is 661
+this epoch test cross entropy loss is 0.7258199479816231, and it made this many right answers 157, 78.5 %
+This 6 epoch training cross-enthropy loss is 0.4927003138367683, and its number of corect guesses is 677
+this epoch test cross entropy loss is 0.8124124196255953, and it made this many right answers 156, 78.0 %
+This 7 epoch training cross-enthropy loss is 0.4635834337716632, and its number of corect guesses is 692
+this epoch test cross entropy loss is 0.7065110712407994, and it made this many right answers 165, 82.5 %
+This 8 epoch training cross-enthropy loss is 0.42080896916101906, and its number of corect guesses is 689
+this epoch test cross entropy loss is 0.6391184722744573, and it made this many right answers 168, 84.0 %
+This 9 epoch training cross-enthropy loss is 0.391999280622577, and its number of corect guesses is 694
+this epoch test cross entropy loss is 0.6277389131059862, and it made this many right answers 165, 82.5 %
+** rate decay
